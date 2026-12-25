@@ -29,3 +29,6 @@ Start with KNOWLEDGE-INDEX.md. For design use anti-AI-slop and UI/UX; for AI app
 
 ## GitHub presentation
 When creating or polishing a repository, consult workflows/github.md and templates/REPOSITORY-README.md. Inspect the actual project first; use Rozi Roti's README structure as a reference for professional presentation, not a fixed visual template. Verify metadata, setup commands, features, tests, links and maintainer details before publishing.
+
+## GitHub profile maintenance
+After completing or materially updating a portfolio-worthy project, check [Hamail's profile README](https://github.com/hamailiqbal2006/hamailiqbal2006) and keep its selected projects, verified milestones, technology interests and public links current. Follow [the profile maintenance workflow](workflows/github.md#profile-maintenance-core). Never expose private projects without permission. If access is unavailable, include a proposed update in the handoff instead of claiming it was published.
