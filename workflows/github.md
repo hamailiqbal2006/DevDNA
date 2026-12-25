@@ -20,3 +20,15 @@ Reference: [Rozi Roti README](https://github.com/hamailiqbal2006/RoziRoti/blob/m
 10. For GitHub About metadata, propose a concise description, verified website and relevant topics; set them only if authorized and supported. For profile README and pinned repos, confirm exact account and permissions. Never fabricate achievements or disclose personal details.
 
 Use [repository README template](../templates/REPOSITORY-README.md) as a flexible starting point. A library, API, research project and knowledge base require different sections.
+
+## Profile maintenance [CORE]
+The public portfolio lives at [hamailiqbal2006/hamailiqbal2006](https://github.com/hamailiqbal2006/hamailiqbal2006). Keep it current as part of the completion and handoff workflow for each portfolio-worthy project or major milestone, not just when explicitly asked to redesign the profile.
+
+1. Verify the authenticated GitHub account, target repository and write permissions. Never misattribute another contributor's work.
+2. Check the project's actual release status, public visibility, README, repository URL and deployment link. Add or refresh selected projects with a concise purpose, meaningful contribution, relevant stack and accurate status. Avoid listing every unfinished experiment.
+3. Add only evidenced milestones, team roles and achievements. Distinguish official GitHub badges from project accomplishments; never manufacture badges or rankings.
+4. Verify contact/social, project and demo links against authoritative public sources or the owner's confirmation. Preserve the existing profile's visual identity and readability, replacing stale information rather than duplicating it.
+5. Do not publish private repository names, links, client information, secrets or unreleased work without explicit approval. Keep personal information limited to what the owner has chosen to publish.
+6. Review the diff, use a focused commit or pull request where appropriate, respect required reviews, verify the rendered profile, and report whether the update was published or remains pending. If GitHub access is unavailable, save a proposed patch for later application.
+
+This is a project-completion checkpoint, not a promise of autonomous background monitoring. Recheck the profile whenever a new project is completed or an existing project has a substantial change; skip edits when it is already accurate.
