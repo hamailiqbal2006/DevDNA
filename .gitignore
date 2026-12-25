@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.sqlite
+*.db
+node_modules/
+__pycache__/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+secrets/
+private/
+*.log
+raw-media/

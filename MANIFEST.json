@@ -1,0 +1,63 @@
+{
+  "name": "DevDNA",
+  "version": "1.0.0",
+  "updated": "2026-12-26",
+  "license": "Documentation authored for user; external sources remain with their creators",
+  "access_note": "Repository was public when initialized; do not commit private material",
+  "entrypoints": [
+    "README.md",
+    "START-HERE.md",
+    "AGENTS.md",
+    "core/working-philosophy.md",
+    "core/preferences.md",
+    "KNOWLEDGE-INDEX.md"
+  ],
+  "source_tags": [
+    "VIDEO",
+    "LOCAL-AUDIT",
+    "CONNECTED-TOOL",
+    "PROJECT-LESSON",
+    "RECOMMENDATION",
+    "UNVERIFIED"
+  ],
+  "modules": [
+    ".github/pull_request_template.md",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "KNOWLEDGE-INBOX.md",
+    "KNOWLEDGE-INDEX.md",
+    "START-HERE.md",
+    "core/decision-framework.md",
+    "core/preferences.md",
+    "core/working-philosophy.md",
+    "environment/antigravity.md",
+    "environment/capability-matrix.md",
+    "environment/chatgpt.md",
+    "environment/gsd.md",
+    "knowledge/ai-rag.md",
+    "knowledge/data-architecture.md",
+    "knowledge/design-direction.md",
+    "knowledge/design-patterns.md",
+    "learning/PROCESS.md",
+    "lessons/project-lessons.md",
+    "prompts/onboarding.md",
+    "sources/video-derived-patterns.md",
+    "standards/anti-ai-slop.md",
+    "standards/architecture.md",
+    "standards/security.md",
+    "standards/ui-ux.md",
+    "templates/HANDOVER.md",
+    "templates/KNOWLEDGE-ENTRY.md",
+    "templates/PROJECT-BRIEF.md",
+    "workflows/deployment.md",
+    "workflows/development.md",
+    "workflows/github.md",
+    "workflows/maintenance.md",
+    "workflows/testing.md"
+  ],
+  "excluded": [
+    "RoziRoti-Film project-specific material",
+    "secrets",
+    "raw video files"
+  ]
+}
