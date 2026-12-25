@@ -1,4 +1,9 @@
 # Changelog
+## 1.1.0 — 2026-12-26
+- Redesigned the README using the actual Rozi Roti documentation structure as a reference.
+- Added original DevDNA emblem, maintainer introduction, contribution guidance and professional repository README blueprint.
+- Expanded GitHub quality standards and agent routing; synchronized index and manifest.
+
 ## 1.0.0 — 2026-12-26
 - Established DevDNA as a living, AI-agnostic development knowledge base in `hamailiqbal2006/DevDNA`.
 - Added cross-account onboarding, operating contract, routing index and manifest.

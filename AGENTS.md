@@ -26,3 +26,6 @@ Summarize goals, changed files, tests executed and outcomes, environment checked
 
 ## Knowledge routing
 Start with KNOWLEDGE-INDEX.md. For design use anti-AI-slop and UI/UX; for AI applications use AI/RAG; for authenticated/database apps use architecture, data and security; for release use testing/deployment. Modules are guidance, not automatic checklist items.
+
+## GitHub presentation
+When creating or polishing a repository, consult workflows/github.md and templates/REPOSITORY-README.md. Inspect the actual project first; use Rozi Roti's README structure as a reference for professional presentation, not a fixed visual template. Verify metadata, setup commands, features, tests, links and maintainer details before publishing.

@@ -32,4 +32,9 @@
 | templates/KNOWLEDGE-ENTRY.md | Knowledge capture form | TEMPLATE |
 | prompts/onboarding.md | Portable instructions for a new chat | TEMPLATE |
 
+| ABOUT.md | Maintainer and public philosophy | PREFERENCE |
+| templates/REPOSITORY-README.md | Professional repository presentation | TEMPLATE |
+| CONTRIBUTING.md | Knowledge contribution process | CORE |
+| SECURITY.md | Repository privacy and security | CORE |
+
 If an indexed file is unavailable, call it missing, never infer its contents. The index is curated, not an instruction to load everything for every coding task.
